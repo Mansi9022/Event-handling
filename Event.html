@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Event Handling </title>
+        <script src="Event.js"></script>
+    </head>
+    <body>
+
+       <!-- 1. Mouse Events 
+
+        <button id="btn">Click Me</button>
+        <script> 
+        let btn = document.getElementById("btn");
+
+    // Click - Fires when the mouse button is clicked 
+        btn.addEventListener("click", function() { 
+            alert("Thanks! For clicking")}); 
+
+    // Double-click - Fires when the mouse is double-clicked
+        btn.addEventListener("dblclick", function() {
+            btn.innerText = "Click Here!"}); 
+
+    // Mouseover - Fires when the mouse pointer enters an element 
+        btn.addEventListener("mouseover", function() { 
+            btn.style.backgroundColor = "purple"}); 
+
+    // Mouseout - Fires when the mouse pointer leaves an element 
+        btn.addEventListener("mouseout", function() { 
+            btn.style.backgroundColor = "grey"}); 
+
+    // Mouse move - Fires when the mouse is moving over an element 
+        btn.addEventListener("mousemove", function(e) {
+            console.log("Mouse at", e.clientX, e.clientY)}); 
+        </script>  -->
+
+
+        <!-- 2. Keyboard Events
+
+        <input type="text" id="inputBox" placeholder="Type Here!"> 
+        <script> 
+        let input = document.getElementById("inputBox");
+
+    // Key down - Fires when a key is pressed down 
+        input.addEventListener("keydown", function(e) {
+        console.log("Key down:", e.key)}); 
+       
+    // Key up - Fires when a key is released 
+        input.addEventListener("keyup", function(e){
+            console.log("Key up:", e.key)});        
+       </script>  -->
+
+
+        <!-- 3.Forms Events
+
+        <form id="myForm"> 
+        <input type="text" id="name" placeholder="Enter your name"> 
+        <button type="submit!">Submit</button> 
+        </form>
+
+        <script> 
+        let form = document.getElementById("myForm"); 
+        let nameInput = document.getElementById("name"); 
+
+        // Submit - Fires when a form is submitted
+        form.addEventListener("submit", (e) => { 
+        e.preventDefault(); 
+        alert("Form submitted with: " + nameInput.value); 
+        }); 
+
+        // Input change - Fires when value changes
+        nameInput.addEventListener("input", function() {
+            console.log("Typing:", nameInput.value)}); 
+
+        // Focus - Fires when element gains focus
+        nameInput.addEventListener("focus", function(){ 
+            nameInput.style.backgroundColor = "lightblue"}); 
+
+        // Blur - Fires when element loses focus 
+        nameInput.addEventListener("blur",function () {
+            nameInput.style.backgroundColor = ""});  
+    
+    </script> -->
+
+
+      
+         <!-- 4.Window / document Events
+    
+       <script> 
+
+       // Load - Fires when page finishesn loading 
+       window.addEventListener("load",function () {
+        console.log("Page Succesfully loaded!")}); 
+
+       // Resize - Fires when window size changes
+       window.addEventListener("resize",function () {
+        console.log("Window resized!")}); 
+
+       // Scroll - Fires when page is scrolled 
+       window.addEventListener("scroll",function () {
+        console.log("you Scrolled!")}); 
+    </script> -->
+
+
+
+      <!-- 5. Clipboard Events  
+
+       <input type="text" id="copyBox" value="Hello !"> 
+
+    <script> 
+      let copyBox = document.getElementById("copyBox"); 
+
+      //   Copy - Fires when text is  copied 
+      copyBox.addEventListener("copy",function () {
+        alert("Text copied!")}); 
+
+      // Cut - Fires when text is cut 
+      copyBox.addEventListener("cut", function() {
+        alert("Text cut!")}); 
+
+      // Paste - Fires when Text is pasted   
+      copyBox.addEventListener("paste",function () {
+        alert("Text pasted!")}); 
+    </script> -->
+
+
+     <!-- 6. Media Events
+
+     <video id="myVideo" width="300" controls> 
+     <source src="panther.mp4" type="video/mp4"> 
+     </video>
+
+     <script> 
+       let video = document.getElementById("myVideo"); 
+
+       //    Play - Fires when media/video starts playing
+       video.addEventListener("play",Function () {
+       alert("Video is playing")});
+      
+      //   Pause - Fires when media is paused
+      video.addEventListener("pause",function () {
+      alert("Video is paused")}); 
+
+       //   ended- fires when media ended
+       video.addEventListener("ended", function() {
+       alert("Video is ended")});
+
+    </script> -->
+
+    <!-- 7. Removing Events 
+
+    <button id="btn">Click Me</button> 
+
+    <script> 
+
+    let btn = document.getElementById("btn"); 
+    function sayHi() { 
+      alert("Hi!"); 
+     } 
+    btn.addEventListener("click", sayHi); 
+
+   // Remove event after 5 seconds 
+    setTimeout(function() { 
+    btn.removeEventListener("click", sayHi); 
+    }, 5000); 
+    </script>  -->
+
+
+    </body>
+</html>
